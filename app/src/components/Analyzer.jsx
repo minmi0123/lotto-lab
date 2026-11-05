@@ -227,7 +227,7 @@ function AnalyzeView({ mine, a }) {
       <div className="hint">각 번호 출현: {mine.map((n) => <span className="tag" key={n} style={{ marginRight: 4 }}>{n}번 {freq[n]}회</span>)}</div>
       <div className="hint" style={{ marginTop: 20, color: 'var(--body-strong)', display: 'flex', alignItems: 'center', gap: 7 }}>
         <Icon name="calendar" size={15} />
-        내 번호와 가장 많이 겹친 역대 회차 TOP 3 <span className="mini">(겹친 번호만 진하게 표시)</span>
+        내 번호와 가장 많이 겹친 역대 회차 TOP 3
       </div>
       {a.top3.map((sm) => (
         <div className="row" key={sm.d.round} style={{ gap: 10, marginTop: 10, alignItems: 'center' }}>
