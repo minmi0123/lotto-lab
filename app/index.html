@@ -13,9 +13,16 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+.mln-links{text-align:center;font-size:12px;line-height:1.6;padding:14px 16px 18px;opacity:.75}
+/* 하단 고정 탭바(.tabbar)에 가리지 않게 탭바 높이만큼 더 띄운다 */
+.mln-links{padding-bottom:calc(var(--tabbar-h, 64px) + 18px + env(safe-area-inset-bottom))}
+.mln-links a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+</style>
 </head>
 <body>
 <div id="root"></div>
+<nav class="mln-links" aria-label="민랩노트"><a href="/">← 민랩노트</a> · <a href="/privacy/">개인정보처리방침</a></nav>
 <script type="module" src="/src/main.jsx"></script>
 </body>
 </html>
